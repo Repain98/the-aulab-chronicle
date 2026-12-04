@@ -30,7 +30,7 @@ Assicurati di avere installato **JDK 25**, **MySQL** e un account **Supabase** (
 
 1. **Clona il repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Repain98/the-aulab-chronicle
    cd the-aulab-chronicle
    ```
 
